@@ -1,0 +1,10 @@
+# Domains
+o-365office.jimdofree[.]com
+fillup.riocap[.]cfd
+
+# IP Addresses
+185.60.251.251
+172.67.144.34
+
+# URLs
+https://fillup.riocap[.]cfd/new/password.php
